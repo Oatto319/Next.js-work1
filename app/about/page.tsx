@@ -33,8 +33,8 @@ export default function AboutPage() {
       <section className="about-section">
         <h2>ติดต่อเรา</h2>
         <p>
-          📍 ที่อยู่: 123 ถนนเพชรบุรี กรุงเทพฯ 10400<br/>
-          📞 เบอร์โทร: 02-123-4567<br/>
+          📍 ที่อยู่: 123 <br/>
+          📞 เบอร์โทร: 0X-xxx-xxxx<br/>
           📧 อีเมล: contact@shophub.co.th<br/>
           ⏰ เวลาเปิด: จันทร์-อาทิตย์ 09:00-21:00 น.
         </p>
